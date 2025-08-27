@@ -1,0 +1,20 @@
+/*  페이지 컨테이너 스타일 */
+.page-container {
+    width: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page-container h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.page-container p {
+    font-size: 1.2rem;
+    color: #555;
+}

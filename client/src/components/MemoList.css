@@ -1,0 +1,150 @@
+/* 메모장 전체를 감싸는 컨테이너 */
+.memo-container {
+    width: 100%;
+    max-width: 800px; /* 메모장 최대 너비 */
+    margin: 2rem auto; /* 위아래 여백 및 중앙 정렬 */
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.memo-container h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+/* 새 메모 입력 폼 */
+.memo-input-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.memo-input {
+    flex-grow: 1;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    resize: none; /* 사용자가 크기 조절 못하게 */
+}
+
+.memo-add-button {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #03c75a;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.memo-add-button:hover {
+    background-color: #02b350;
+}
+
+/* 메모 목록 (카드 그리드) */
+.memo-list {
+    list-style-type: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* 반응형 그리드 */
+    gap: 1.5rem;
+}
+
+/* 개별 메모 카드 */
+.memo-item {
+    background-color: #fff;
+    padding: 1rem;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* 내용과 버튼 사이에 공간 부여 */
+    min-height: 100px;
+}
+
+.memo-item p {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 1rem;
+    white-space: pre-wrap; /* 줄바꿈 적용 */
+    word-break: break-word; /* 긴 단어 줄바꿈 */
+}
+
+.memo-delete-button {
+    align-self: flex-end; /* 버튼을 오른쪽 아래로 */
+    padding: 0.3rem 0.7rem;
+    border: 1px solid #ffcccb;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #f5222d;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.memo-delete-button:hover {
+    background-color: #f5222d;
+    color: white;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.modal-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.modal-buttons button {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.modal-confirm-btn {
+    background-color: #03c75a;
+    color: white;
+}
+
+.modal-cancel-btn {
+    background-color: #f0f0f0;
+    color: #333;
+}

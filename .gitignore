@@ -1,0 +1,7 @@
+# Node.js 서버 관련 제외 파일
+/server/node_modules
+/server/.env
+
+# React 클라이언트 관련 제외 파일
+/client/node_modules
+/client/dist
